@@ -296,8 +296,8 @@ function check(){
   if(done)return;const v=norm(ans.value);if(!v)return;
   if(v==='кинолента'||v==='kinolenta'){
     done=true;msg.innerHTML='<b>Верно ✦</b>';showTicket();return;
-    setTimeout(()=>{const a=document.createElement('a');a.href='https://www.google.com';a.target='_top';a.rel='noopener';document.body.appendChild(a);a.click();
-      setTimeout(()=>{msg.innerHTML='<b>Верно ✦</b><br><a id="go" href="https://www.google.com" target="_blank" rel="noopener">Открыть google.com</a>'},900)},1100);
+    setTimeout(()=>{const a=document.createElement('a');a.href='https://youtu.be/YoFK03S2ddY';a.target='_top';a.rel='noopener';document.body.appendChild(a);a.click();
+      setTimeout(()=>{msg.innerHTML='<b>Верно ✦</b><br><a id="go" href="https://youtu.be/YoFK03S2ddY" target="_blank" rel="noopener">Открыть</a>'},900)},1100);
   }else{
     if(nameFx(v))return;fails++;row.classList.remove('shake');void row.offsetWidth;row.classList.add('shake');ans.value='';
     msg.innerHTML=fails>=3?'Подсказка: <b>Баста</b>':'Не то… попробуй ещё ('+fails+'/3)';
