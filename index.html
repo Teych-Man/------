@@ -138,10 +138,10 @@ function drawFx(t,dt){
     g.save();g.textAlign='center';g.font=`${Math.min(30,W*.07)|0}px 'Marck Script',cursive`;g.shadowColor='rgba(160,185,255,.9)';g.shadowBlur=18;
     g.fillStyle=`rgba(255,247,215,${a})`;g.fillText('Желание принято ✦',w.x,w.y-w.l*26);g.restore()}
 }
-function goYT(){const a=document.createElement('a');a.href='https://youtu.be/YoFK03S2ddY';a.target='_top';a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(()=>{document.getElementById('tkmsg').innerHTML='<a id="go" href="https://www.youtube.com/watch?v=B5unCXpegAw" target="_blank" rel="noopener">ОТКРЫТЬ</a>'},900)}
+function goYT(){const a=document.createElement('a');a.href='https://youtu.be/YoFK03S2ddY';a.target='_top';a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(()=>{document.getElementById('tkmsg').innerHTML='<a id="go" href="https://youtu.be/YoFK03S2ddY" target="_blank" rel="noopener">ОТКРЫТЬ</a>'},900)}
 function playVideo(){
   const v=document.getElementById('video');
-  v.innerHTML='<iframe src="https://www.youtube.com/embed/B5unCXpegAw?autoplay=1&rel=0&playsinline=1" title="Видео" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe><a href="https://www.youtube.com/watch?v=B5unCXpegAw" target="_blank" rel="noopener">Открыть на YouTube ↗</a>';
+  v.innerHTML='<iframe src="https://youtu.be/YoFK03S2ddY" title="Видео" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe><a href="https://youtu.be/YoFK03S2ddY" target="_blank" rel="noopener">Открыть на YouTube ↗</a>';
   v.classList.add('on');setTimeout(()=>document.getElementById('ticket').classList.remove('on'),1100);
 }
 function typeTo(el,text,ms){return new Promise(res=>{let i=0;el.classList.add('cur');const iv=setInterval(()=>{const s=document.createElement('span');s.className='ch';s.textContent=text[i++];el.appendChild(s);if(i>=text.length){clearInterval(iv);res()}},ms)})}
