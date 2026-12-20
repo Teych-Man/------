@@ -57,7 +57,6 @@ body{touch-action:none}
 </head>
 <body>
 <canvas id="c"></canvas>
-<button id="skip">Пропустить ✈</button>
 <div id="ui">
   <h1 id="t1" aria-label="Проверка!"></h1>
   <h2 id="t2"></h2>
@@ -68,7 +67,7 @@ body{touch-action:none}
   <div id="msg"></div>
 </div>
 <div id="video"></div>
-<div id="hint">веди пальцем или курсором — самолёт летит за тобой · лови падающие звёзды ✦</div>
+<div id="hint">веди пальцем - самолёт летит за тобой · лови падающие звёзды</div>
 <div id="ticket"><div class="tk">
 <div class="tk-main"><div class="tk-top"><span>✈ BOARDING PASS</span><span>ПОСАДОЧНЫЙ ТАЛОН · ҰШУҒА ШЫҒУ ТАЛОНЫ</span></div>
 <div class="tk-route"><div><small>ОТКУДА · FROM</small><b>ALA</b><em>Алматы</em></div><div class="tk-plane">✈</div><div style="text-align:right"><small>КУДА · TO</small><b>KSN</b><em>Костанай</em></div></div>
@@ -136,7 +135,7 @@ function drawFx(t,dt){
       gr.addColorStop(0,`rgba(255,250,220,${1-q})`);gr.addColorStop(1,'rgba(255,230,160,0)');g.fillStyle=gr;g.beginPath();g.arc(w.ox,w.oy,r,0,7);g.fill()}
     const a=sm(w.l/.35)*(1-sm((w.l-1.9)/.9));
     g.save();g.textAlign='center';g.font=`${Math.min(30,W*.07)|0}px 'Marck Script',cursive`;g.shadowColor='rgba(160,185,255,.9)';g.shadowBlur=18;
-    g.fillStyle=`rgba(255,247,215,${a})`;g.fillText('Желание принято ✦',w.x,w.y-w.l*26);g.restore()}
+    g.fillStyle=`rgba(255,247,215,${a})`;g.fillText('Вас услышали ✦',w.x,w.y-w.l*26);g.restore()}
 }
 function goYT(){const a=document.createElement('a');a.href='https://youtu.be/YoFK03S2ddY';a.target='_top';a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(()=>{document.getElementById('tkmsg').innerHTML='<a id="go" href="https://youtu.be/YoFK03S2ddY" target="_blank" rel="noopener">ОТКРЫТЬ</a>'},900)}
 function playVideo(){
@@ -155,7 +154,7 @@ function showTicket(){document.getElementById('ticket').classList.add('on');setT
   document.getElementById('ticket').classList.add('on');
   setTimeout(()=>{document.getElementById('tkbar').style.width='100%'},60);
   setTimeout(()=>{const a=document.createElement('a');a.href='https://www.google.com';a.target='_top';a.rel='noopener';document.body.appendChild(a);a.click();
-    setTimeout(()=>{document.getElementById('tkmsg').innerHTML='<a id="go" href="https://www.google.com" target="_blank" rel="noopener">ОТКРЫТЬ GOOGLE.COM</a>'},900)},6400);
+    setTimeout(()=>{document.getElementById('tkmsg').innerHTML='<a id="go" href="https://www.google.com" target="_blank" rel="noopener">ОТКРЫТЬ</a>'},900)},6400);
 }
 
 /* cloud sprites */
